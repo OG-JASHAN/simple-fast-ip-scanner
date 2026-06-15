@@ -13,7 +13,7 @@ A high-performance, visually polished port scanner designed for Termux, built wi
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/OG-JASHAN/simple-fast-ip-scanner.git
+   git clone https://github.com/MIGHTY-JERRY/simple-fast-ip-scanner.git
    cd simple-fast-ip-scanner
    ```
 
